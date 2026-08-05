@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+:root {
+  --background: #09090b;
+  --card: #111114;
+  --border: #27272a;
+  --text: #fafafa;
+  --muted: #a1a1aa;
+  --orange: #ff8000;
+  --purple: #8b5cf6;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-heading);
+}
+
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--card);
+}
