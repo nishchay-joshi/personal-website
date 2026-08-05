@@ -1,4 +1,8 @@
 import { useEffect, useState } from "react";
+import {
+  linkinParkSongs,
+  pinkFloydSongs,
+} from "@/data/music";
 
 type Props = {
   image: string;
@@ -6,61 +10,6 @@ type Props = {
   type: "pinkfloyd" | "linkinpark";
 };
 
-const pinkFloydSongs = [
-  {
-    title: "Wish You Were Here",
-    year: "1975",
-    quote: "Shine on."
-  },
-  {
-    title: "Comfortably Numb",
-    year: "1979",
-    quote: "Just a little pinprick."
-  },
-  {
-    title: "Time",
-    year: "1973",
-    quote: "Ticking away..."
-  },
-  {
-    title: "Echoes",
-    year: "1971",
-    quote: "Overhead the albatross..."
-  },
-  {
-    title: "Money",
-    year: "1973",
-    quote: "It's a gas."
-  }
-];
-
-const linkinParkSongs = [
-  {
-    title: "Breaking The Habit",
-    year: "2003",
-    quote: "One step at a time."
-  },
-  {
-    title: "Waiting For The End",
-    year: "2010",
-    quote: "The hardest part."
-  },
-  {
-    title: "Numb",
-    year: "2003",
-    quote: "I've become so numb."
-  },
-  {
-    title: "Faint",
-    year: "2003",
-    quote: "I won't be ignored."
-  },
-  {
-    title: "Lost",
-    year: "2023",
-    quote: "Found years later."
-  }
-];
 
 export default function MusicCard({
   image,

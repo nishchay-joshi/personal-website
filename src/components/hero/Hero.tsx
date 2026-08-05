@@ -2,8 +2,8 @@ import MusicCard from "./MusicCard";
 import SocialLinks from "./SocialLinks";
 import TypingText from "./TypingText";
 
-import pinkFloyd from "@/assets/images/pink-floyd.jpg";
-import linkinPark from "@/assets/images/linkin-park.jpg";
+import pinkFloyd from "@/assets/images/pink-floyd.png";
+import linkinPark from "@/assets/images/linkin-park.png";
 
 export default function Hero() {
   return (
