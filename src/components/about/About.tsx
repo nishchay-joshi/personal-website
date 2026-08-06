@@ -1,31 +1,35 @@
 import { about } from "@/data/about";
+import me from "@/assets/images/me.png";
 
 export default function About() {
   return (
     <section
       id="about"
-      className="mx-auto max-w-5xl px-6 py-28"
+      className="mx-auto max-w-5xl px-6 py-24 lg:py-28"
     >
-      <h2 className="mb-16 text-center text-4xl font-bold tracking-tight">
+      <h2 className="mb-12 text-center text-4xl font-bold tracking-tight lg:mb-16">
         About
       </h2>
-      <div className="grid gap-14 lg:grid-cols-[220px_1fr]">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-[220px_1fr] lg:gap-14">
         <div className="flex justify-center">
           <img
-            src="src/assets/images/me.png"
+            src={me}
             alt="Nishchay Joshi"
             className="
-              h-56
-              w-56
+              h-48
+              w-48
               rounded-full
-              object-cover
               border
               border-zinc-800
+              object-cover
+
+              lg:h-56
+              lg:w-56
             "
           />
         </div>
         <div>
-          <p className="text-lg leading-9 text-zinc-300">
+          <p className="text-base leading-8 text-zinc-300 lg:text-lg lg:leading-9">
             {about.intro}
           </p>
           <div className="mt-10">

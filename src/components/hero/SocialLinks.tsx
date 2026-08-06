@@ -6,10 +6,12 @@ export default function SocialLinks() {
       className="
         mt-10
         grid
-        grid-cols-3
-        gap-3
         w-full
-        max-w-[480px]
+        max-w-[500px]
+        grid-cols-2
+        gap-3
+
+        sm:grid-cols-3
       "
     >
       {socialLinks.map((link) => {
@@ -21,15 +23,15 @@ export default function SocialLinks() {
             target={link.href ? "_blank" : undefined}
             rel={link.href ? "noopener noreferrer" : undefined}
             className="
+              flex
               h-12
+              items-center
+              justify-center
+              gap-2
               rounded-xl
               border
               border-zinc-800
               bg-zinc-950
-              flex
-              items-center
-              justify-center
-              gap-2
               transition-all
               duration-300
               hover:-translate-y-1
@@ -39,7 +41,7 @@ export default function SocialLinks() {
           >
             {Icon && (
               <Icon
-                className={`${link.color} text-lg transition-transform duration-300 group-hover:scale-110`}
+                className={`${link.color} text-lg`}
               />
             )}
             <span className="text-sm font-medium">
