@@ -46,9 +46,11 @@ export default function ProjectCard({
           "
         />
       </div>
-      <p className="mt-5 leading-7 text-zinc-400">
-        {description}
-      </p>
+      {description && (
+        <p className="mt-5 break-words leading-7 text-zinc-400">
+          {description}
+        </p>
+      )}
       <div className="mt-8 flex flex-wrap gap-2">
         {tech.map((item) => (
           <span

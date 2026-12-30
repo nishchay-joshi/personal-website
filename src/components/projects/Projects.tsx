@@ -1,8 +1,10 @@
 import { FaArrowUpRightFromSquare } from "react-icons/fa6";
-import { projects } from "@/data/projects";
+import { usePinnedProjects } from "@/hooks/usePinnedProjects";
 import ProjectCard from "./ProjectCard";
 
 export default function Projects() {
+  const projects = usePinnedProjects();
+
   return (
     <section
       id="projects"
@@ -12,14 +14,12 @@ export default function Projects() {
         Featured Projects
       </h2>
       <div className="grid gap-8 md:grid-cols-2">
-        {projects
-          .filter((project) => project.featured)
-          .map((project) => (
-            <ProjectCard
-              key={project.title}
-              {...project}
-            />
-          ))}
+        {projects.map((project) => (
+          <ProjectCard
+            key={project.github}
+            {...project}
+          />
+        ))}
       </div>
       <div className="mt-14 text-center">
         <a
