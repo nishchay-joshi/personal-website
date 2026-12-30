@@ -9,7 +9,7 @@ export default function TechStack() {
       <h2 className="mb-16 text-center text-4xl font-bold tracking-tight">
         Tech Stack
       </h2>
-      <div className="mx-auto max-w-5xl rounded-3xl border border-zinc-800 bg-zinc-950 p-8 md:p-10">
+      <div className="mx-auto max-w-5xl rounded-3xl border border-zinc-800 bg-zinc-950 p-6 sm:p-8 md:p-10">
         <div className="mb-10 font-mono text-sm text-zinc-500">
           nishchay@portfolio:~$ stack --list
         </div>
@@ -17,7 +17,7 @@ export default function TechStack() {
           {Object.entries(techStack).map(([category, skills]) => (
             <div
               key={category}
-              className="grid grid-cols-[160px_1fr] gap-6"
+              className="grid grid-cols-1 gap-3 sm:grid-cols-[160px_1fr] sm:gap-6"
             >
               <h3
                 className="

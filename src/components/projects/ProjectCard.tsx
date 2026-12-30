@@ -25,18 +25,20 @@ export default function ProjectCard({
         border
         border-zinc-800
         bg-zinc-950
-        p-8
+        p-6
+        sm:p-8
         transition-all
         duration-300
         hover:border-zinc-700
       "
     >
-      <div className="flex items-start justify-between">
-        <h3 className="text-2xl font-semibold">
+      <div className="flex items-start justify-between gap-4">
+        <h3 className="min-w-0 break-words text-2xl font-semibold">
           {title}
         </h3>
         <FaArrowUpRightFromSquare
           className="
+            shrink-0
             text-zinc-500
             transition-transform
             duration-300
