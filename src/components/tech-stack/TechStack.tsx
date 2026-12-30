@@ -17,7 +17,7 @@ export default function TechStack() {
           {Object.entries(techStack).map(([category, skills]) => (
             <div
               key={category}
-              className="grid grid-cols-1 gap-3 sm:grid-cols-[160px_1fr] sm:gap-6"
+              className="grid grid-cols-1 gap-3 sm:grid-cols-[10rem_1fr] sm:gap-6"
             >
               <h3
                 className="

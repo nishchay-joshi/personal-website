@@ -7,7 +7,7 @@ export default function SocialLinks() {
         mt-10
         grid
         w-full
-        max-w-[500px]
+        max-w-[31.25rem]
         grid-cols-2
         gap-3
 

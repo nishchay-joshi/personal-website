@@ -59,7 +59,7 @@ export default function MusicCard({
     <p
       className="
         mt-5
-        text-[11px]
+        text-[0.6875rem]
         uppercase
         tracking-[0.35em]
         text-zinc-500
@@ -67,7 +67,7 @@ export default function MusicCard({
     >
       {artist}
     </p>
-    <div className="min-h-[72px]">
+    <div className="min-h-[4.5rem]">
       <h3 className="mt-2 text-2xl font-semibold leading-tight">
         {song.title}
       </h3>

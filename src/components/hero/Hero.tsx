@@ -8,7 +8,7 @@ import linkinPark from "@/assets/images/linkin-park.png";
 export default function Hero() {
   return (
     <section className="flex min-h-dvh items-center justify-center px-6 py-12 lg:px-10">
-      <div className="w-full max-w-[1280px]">
+      <div className="w-full max-w-[80rem]">
         <div
           className="
             grid
@@ -17,9 +17,9 @@ export default function Hero() {
             gap-10
             sm:grid-cols-2
             sm:gap-6
-            lg:grid-cols-[240px_minmax(0,1fr)_240px]
+            lg:grid-cols-[15rem_minmax(0,1fr)_15rem]
             lg:gap-8
-            xl:grid-cols-[270px_minmax(0,1fr)_270px]
+            xl:grid-cols-[16.875rem_minmax(0,1fr)_16.875rem]
             xl:gap-12
           "
         >

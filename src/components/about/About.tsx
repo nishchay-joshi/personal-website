@@ -10,7 +10,7 @@ export default function About() {
       <h2 className="mb-12 text-center text-4xl font-bold tracking-tight lg:mb-16">
         About
       </h2>
-      <div className="grid grid-cols-1 gap-12 lg:grid-cols-[220px_1fr] lg:gap-14">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-[14rem_1fr] lg:gap-14">
         <div className="flex justify-center">
           <img
             src={me}
