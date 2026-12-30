@@ -7,7 +7,10 @@ function toProject(repo: PinnedRepo): Project {
   const override = projects.find(
     (project) => project.github.toLowerCase() === repo.url.toLowerCase(),
   );
-  if (override) return override;
+  // An empty override description falls back to the one on GitHub.
+  if (override) {
+    return { ...override, description: override.description || repo.description };
+  }
 
   return {
     title: repo.name

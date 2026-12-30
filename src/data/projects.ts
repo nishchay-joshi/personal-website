@@ -39,16 +39,16 @@ export const projects: Project[] = [
     github: "https://github.com/nishchay-joshi/Screenshot-OCR",
   },
   {
-    title: "Personal Website",
-    description: "This portfolio, built with React, TypeScript and Tailwind CSS.",
-    tech: ["React", "TypeScript", "Tailwind CSS"],
-    github: "https://github.com/nishchay-joshi/personal-website",
-  },
-  {
     title: "ASCII art generator",
     description:
       "A command-line application that converts images into ASCII art",
     tech: ["C++", "OpenCV", "CMake"],
     github: "https://github.com/nishchay-joshi/ascii-generator-cli",
+  },
+  {
+    title: "RTC Whiteboard",
+    description: "",
+    tech: ["TypeScript"],
+    github: "https://github.com/nishchay-joshi/rtcwhiteboard",
   },
 ];
