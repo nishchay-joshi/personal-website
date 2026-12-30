@@ -15,19 +15,22 @@ export default function Hero() {
             grid-cols-1
             items-center
             gap-10
-            lg:grid-cols-[240px_1fr_240px]
-            lg:gap-12
-            xl:grid-cols-[270px_1fr_270px]
+            sm:grid-cols-2
+            sm:gap-6
+            lg:grid-cols-[240px_minmax(0,1fr)_240px]
+            lg:gap-8
+            xl:grid-cols-[270px_minmax(0,1fr)_270px]
+            xl:gap-12
           "
         >
-          <div className="order-2 lg:order-1">
+          <div className="order-2 mx-auto w-full max-w-sm self-stretch [&>div]:h-full lg:max-w-none lg:self-center lg:[&>div]:h-auto lg:order-1">
             <MusicCard
               image={pinkFloyd}
               artist="Pink Floyd"
               type="pinkfloyd"
             />
           </div>
-          <div className="order-1 flex flex-col items-center lg:order-2">
+          <div className="order-1 flex flex-col items-center sm:col-span-2 lg:order-2 lg:col-span-1">
             <p className="mb-3 text-zinc-500">
               Hello, I'm
             </p>
@@ -50,7 +53,7 @@ export default function Hero() {
               Scroll ↓
             </div>
           </div>
-          <div className="order-3">
+          <div className="order-3 mx-auto w-full max-w-sm self-stretch [&>div]:h-full lg:max-w-none lg:self-center lg:[&>div]:h-auto">
             <MusicCard
               image={linkinPark}
               artist="Linkin Park"

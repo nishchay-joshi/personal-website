@@ -2,7 +2,7 @@ import { TypeAnimation } from "react-type-animation";
 
 export default function TypingText() {
   return (
-    <div className="mt-8 text-xl text-zinc-400 h-10">
+    <div className="mt-8 min-h-10 text-center text-lg text-zinc-400 min-[360px]:text-xl">
 
       <TypeAnimation
         sequence={[
