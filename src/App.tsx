@@ -1,5 +1,6 @@
-import { createBrowserRouter, Outlet, ScrollRestoration } from "react-router";
+import { createBrowserRouter, Outlet, ScrollRestoration, useLocation } from "react-router";
 import { RouterProvider } from "react-router/dom";
+import Header from "./components/header/Header";
 import { loadBlog } from "./data/blogs";
 import Blogs from "./pages/Blogs";
 import Home from "./pages/Home";
@@ -7,8 +8,11 @@ import NotFound from "./pages/NotFound";
 import Portfolio from "./pages/Portfolio";
 
 function Layout() {
+  const { pathname } = useLocation();
+
   return (
     <>
+      {pathname !== "/" && <Header />}
       <Outlet />
       <ScrollRestoration />
     </>
