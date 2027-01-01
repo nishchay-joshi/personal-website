@@ -1,5 +1,7 @@
 import { createBrowserRouter, Outlet, ScrollRestoration } from "react-router";
 import { RouterProvider } from "react-router/dom";
+import Home from "./pages/Home";
+import NotFound from "./pages/NotFound";
 import Portfolio from "./pages/Portfolio";
 
 function Layout() {
@@ -14,7 +16,11 @@ function Layout() {
 const router = createBrowserRouter([
   {
     Component: Layout,
-    children: [{ path: "/", Component: Portfolio }],
+    children: [
+      { path: "/", Component: Home },
+      { path: "/portfolio", Component: Portfolio },
+      { path: "*", Component: NotFound },
+    ],
   },
 ]);
 
