@@ -1,20 +1,46 @@
-# Personal website
+# Nishchay Joshi
 
-React, TypeScript and Tailwind CSS, built with Vite and hosted on Vercel.
+My personal website, with my portfolio and blogs about the projects I build.
 
-| Path            | Page           |
-| --------------- | -------------- |
-| `/`             | Home           |
-| `/portfolio`    | Portfolio      |
-| `/blogs`        | All blog posts |
-| `/blogs/<name>` | One blog post  |
+**Live at [nishchay-joshi-portfolio.vercel.app](https://nishchay-joshi-portfolio.vercel.app)**
 
-## Running it
+| Page | What's there |
+| --- | --- |
+| [`/`](https://nishchay-joshi-portfolio.vercel.app) | Home |
+| [`/portfolio`](https://nishchay-joshi-portfolio.vercel.app/portfolio) | About me, tech stack, projects and interests |
+| [`/blogs`](https://nishchay-joshi-portfolio.vercel.app/blogs) | All blog posts |
+| `/blogs/<name>` | One blog post |
+
+## Built with
+
+- React, TypeScript and Vite
+- Tailwind CSS
+- React Router for the pages
+- react-markdown and highlight.js for blog posts
+- Vercel for hosting, plus one serverless function that reads my pinned GitHub repositories
+
+## Running it locally
+
+Needs Node.js 22.22 or newer.
 
 ```sh
 npm install
 npm run dev
 ```
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the site locally, including draft posts |
+| `npm run build` | Checks types and blog posts, then builds the site |
+| `npm run preview` | Serves the built site, without drafts |
+| `npm run lint` | Runs ESLint |
+
+## Updating the portfolio
+
+- **Projects** come from the repositories pinned on my GitHub profile. To change
+  how one is shown, edit its entry in `src/data/projects.ts`.
+- **Everything else** (about, tech stack, interests, music and links) is in `src/data`.
+- **Resume:** replace `public/resume.pdf`.
 
 ## Writing a blog
 
