@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 
 :root {
@@ -48,4 +49,26 @@ body {
   border: 1px solid var(--border);
   border-radius: 18px;
   background: var(--card);
+}
+
+/* Markdown posts: code blocks match the site's cards. */
+.blog-body pre {
+  border: 1px solid var(--color-zinc-800);
+  border-radius: 1rem;
+  background: var(--color-zinc-950);
+}
+
+.blog-body pre code.hljs {
+  padding: 0;
+  background: none;
+}
+
+/* The typography plugin adds backticks and quote marks around these. */
+.blog-body :is(code, blockquote p)::before,
+.blog-body :is(code, blockquote p)::after {
+  content: none;
+}
+
+.blog-body img {
+  border-radius: 1rem;
 }

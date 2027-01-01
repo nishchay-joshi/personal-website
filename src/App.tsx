@@ -1,5 +1,6 @@
 import { createBrowserRouter, Outlet, ScrollRestoration } from "react-router";
 import { RouterProvider } from "react-router/dom";
+import { loadBlog } from "./data/blogs";
 import Blogs from "./pages/Blogs";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
@@ -17,10 +18,16 @@ function Layout() {
 const router = createBrowserRouter([
   {
     Component: Layout,
+    HydrateFallback: () => null,
     children: [
       { path: "/", Component: Home },
       { path: "/portfolio", Component: Portfolio },
       { path: "/blogs", Component: Blogs },
+      {
+        path: "/blogs/:slug",
+        loader: ({ params }) => loadBlog(params.slug!),
+        lazy: { Component: async () => (await import("./pages/BlogPost")).default },
+      },
       { path: "*", Component: NotFound },
     ],
   },
