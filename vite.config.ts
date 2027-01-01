@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 import { GET } from "./api/pinned.ts";
+import { blogs } from "./plugins/blogs.ts";
 
 // Serves the Vercel function during `npm run dev` and `npm run preview`.
 function pinnedApi(): Plugin {
@@ -24,6 +25,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     pinnedApi(),
+    blogs(),
   ],
   resolve: {
     alias: {

@@ -1,5 +1,6 @@
 import { createBrowserRouter, Outlet, ScrollRestoration } from "react-router";
 import { RouterProvider } from "react-router/dom";
+import Blogs from "./pages/Blogs";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Portfolio from "./pages/Portfolio";
@@ -19,6 +20,7 @@ const router = createBrowserRouter([
     children: [
       { path: "/", Component: Home },
       { path: "/portfolio", Component: Portfolio },
+      { path: "/blogs", Component: Blogs },
       { path: "*", Component: NotFound },
     ],
   },
