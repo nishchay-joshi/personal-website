@@ -13,10 +13,6 @@
   --font-mono: "JetBrains Mono", monospace;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 /* Scale the whole layout proportionally on very large screens (sizes are rem-based). */
 @media (min-width: 2200px) and (min-height: 1200px) {
   html {

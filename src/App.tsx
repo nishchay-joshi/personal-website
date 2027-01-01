@@ -1,23 +1,23 @@
-import './App.css'
-import Hero from "./components/hero/Hero";
-import About from "./components/about/About";
-import TechStack from './components/tech-stack/TechStack';
-import Projects from './components/projects/Projects';
-import Interests from './components/interests/Interests';
-import Footer from './components/footer/Footer';
+import { createBrowserRouter, Outlet, ScrollRestoration } from "react-router";
+import { RouterProvider } from "react-router/dom";
+import Portfolio from "./pages/Portfolio";
 
-function App() {
-
+function Layout() {
   return (
     <>
-      <Hero></Hero>
-      <About></About>
-      <TechStack></TechStack>
-      <Projects></Projects>
-      <Interests></Interests>
-      <Footer></Footer>
+      <Outlet />
+      <ScrollRestoration />
     </>
-  )
+  );
 }
 
-export default App
+const router = createBrowserRouter([
+  {
+    Component: Layout,
+    children: [{ path: "/", Component: Portfolio }],
+  },
+]);
+
+export default function App() {
+  return <RouterProvider router={router} />;
+}
